@@ -1,13 +1,7 @@
 # SAF Agentic Organization Manager
 
-The product of the [Systemic Agentic Framework (SAF)](https://poesis.cloud/docs/saf/) that
-manages the lifecycle of an agentic organization. It is a Python package.
-
-SAF's products, in order: SAF Agentic Organization, SAF Agentic Organization Manager, Agentic
-Harness, SAF Agent.
-
-This repository was created on 2026-12-16 to hold the product; its code moves here from where it
-is developed today.
+> **Dropped on 2026-12-28.** The [Systemic Agentic Framework (SAF)](https://poesis.cloud/docs/saf/)
+> has no organization manager. This repository never held code; it is archived.
 
 ## License
 
